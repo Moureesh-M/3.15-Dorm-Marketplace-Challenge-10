@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dorm Marketplace MVP</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">Dorm Marketplace MVP</p>
+        <h1>List, claim, and settle dorm items without a database.</h1>
+        <p class="lede">
+          One server owns the item state so claims are atomic, expiring reservations are
+          released automatically, and a seller can override a hallway sale.
+        </p>
+      </section>
+
+      <section class="controls">
+        <label>
+          Buyer name
+          <input id="buyerName" type="text" placeholder="Enter your name" />
+        </label>
+        <button id="refreshButton" type="button">Refresh items</button>
+      </section>
+
+      <section>
+        <div class="section-head">
+          <h2>Items</h2>
+          <p id="statusSummary"></p>
+        </div>
+        <div id="itemsGrid" class="grid"></div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
